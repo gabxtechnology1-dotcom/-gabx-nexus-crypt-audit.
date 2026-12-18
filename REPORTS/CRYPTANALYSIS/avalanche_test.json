@@ -1,0 +1,14 @@
+{
+    "engine": "GNX-P1600 Cryptanalysis Center",
+    "analysis": "Single-bit avalanche",
+    "version": "1.0",
+    "target": "GNX-P1600 v2.1",
+    "input_bits": 1600,
+    "trials": 1600,
+    "mean_changed_bits": 799.835625,
+    "mean_avalanche_percent": 49.9897265625,
+    "minimum_changed_bits": 744,
+    "maximum_changed_bits": 867,
+    "interpretation": "Mesure exp\u00e9rimentale de diffusion de la permutation ; ne constitue pas une preuve de s\u00e9curit\u00e9.",
+    "created_utc": "2026-12-08T11:30:30.918796+00:00"
+}

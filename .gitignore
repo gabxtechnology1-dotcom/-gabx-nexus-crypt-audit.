@@ -1,0 +1,28 @@
+﻿# --- COMPILATIONS PYINSTALLER ---
+build/
+dist/
+*.spec
+*.exe
+
+# --- FICHIERS DE SAUVEGARDE ---
+*.bak
+*.tmp
+*.log
+
+# --- DONNEES LOCALES ---
+gnx_ledger_chain.json
+*.sqlite
+*.db
+
+# --- SECRETS ET ENVIRONNEMENT ---
+.env
+.env.*
+*.key
+*.pem
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
